@@ -1,0 +1,12 @@
+/home/star/Documents/GitHub/WarehouseMaster/WarehouseMaster.Data/bin/Debug/net10.0/WarehouseMaster.Data.deps.json
+/home/star/Documents/GitHub/WarehouseMaster/WarehouseMaster.Data/bin/Debug/net10.0/WarehouseMaster.Data.dll
+/home/star/Documents/GitHub/WarehouseMaster/WarehouseMaster.Data/bin/Debug/net10.0/WarehouseMaster.Data.pdb
+/home/star/Documents/GitHub/WarehouseMaster/WarehouseMaster.Data/obj/Debug/net10.0/WarehouseMaster.Data.csproj.AssemblyReference.cache
+/home/star/Documents/GitHub/WarehouseMaster/WarehouseMaster.Data/obj/Debug/net10.0/WarehouseMaster.Data.GeneratedMSBuildEditorConfig.editorconfig
+/home/star/Documents/GitHub/WarehouseMaster/WarehouseMaster.Data/obj/Debug/net10.0/WarehouseMaster.Data.AssemblyInfoInputs.cache
+/home/star/Documents/GitHub/WarehouseMaster/WarehouseMaster.Data/obj/Debug/net10.0/WarehouseMaster.Data.AssemblyInfo.cs
+/home/star/Documents/GitHub/WarehouseMaster/WarehouseMaster.Data/obj/Debug/net10.0/WarehouseMaster.Data.csproj.CoreCompileInputs.cache
+/home/star/Documents/GitHub/WarehouseMaster/WarehouseMaster.Data/obj/Debug/net10.0/WarehouseMaster.Data.dll
+/home/star/Documents/GitHub/WarehouseMaster/WarehouseMaster.Data/obj/Debug/net10.0/refint/WarehouseMaster.Data.dll
+/home/star/Documents/GitHub/WarehouseMaster/WarehouseMaster.Data/obj/Debug/net10.0/WarehouseMaster.Data.pdb
+/home/star/Documents/GitHub/WarehouseMaster/WarehouseMaster.Data/obj/Debug/net10.0/ref/WarehouseMaster.Data.dll

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WarehouseMaster.Data/WarehouseMaster.Data.csproj" />
+  <Project Path="WarehouseMaster.Web/WarehouseMaster.Web.csproj" />
+</Solution>
